@@ -1396,7 +1396,7 @@
 @media (max-width: 700px) { #program .nov3-film-grid { grid-template-columns: minmax(0,1fr); } }
 
 </style>
-<meta name="festival-content-version" content="2026-11-09-film-synopses"/>
+<meta name="festival-content-version" content="2026-12-02-press-and-film-facts"/>
 <style id="festival-results-styles">
 
 /* Festival results: first edition, November 2026. */
@@ -1504,6 +1504,81 @@
 #results .film-about summary:hover { color: #f0d89d; }
 #results .film-about summary:focus-visible { outline: 2px solid #e8cc8c; outline-offset: 4px; border-radius: 2px; }
 #results .film-about p { margin: 10px 0 0; }
+
+</style>
+<style id="press-letter-styles">
+
+/* Film facts, Indian press coverage and the museum letter. */
+#results .laureate-credits, #results .laureate-runtime { margin-top: 6px; color: #c7bcaa; font-size: 12px; line-height: 1.75; }
+#results .laureate-fact-label { color: #a89b85; }
+#india-press { margin-top: 36px; padding-top: 32px; border-top: 1px solid rgba(212,175,55,.24); }
+#india-press .press-extension-header { max-width: 720px; margin: 0 auto 28px; text-align: center; }
+#india-press .press-extension-title { margin: 0 0 14px; color: #f0e5d1; font: 600 clamp(34px,4vw,46px)/1.12 'Cormorant Garamond',Georgia,serif; }
+#india-press .press-extension-header .results-body { margin: 0 auto; }
+#india-press .press-group-title { margin: 0 0 18px; color: #dfc181; font-size: 11px; font-weight: 500; line-height: 1.7; letter-spacing: .13em; text-transform: uppercase; }
+#india-press .press-scan-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 22px; }
+#india-press .press-scan-card, #india-press .press-story { min-width: 0; overflow: hidden; border: 1px solid rgba(212,175,55,.24); border-radius: 16px; background: rgba(7,8,12,.7); }
+#india-press .press-image-slot { position: relative; overflow: hidden; min-width: 0; background: #111116; }
+#india-press .press-image-slot--scan { height: 350px; border-bottom: 1px solid rgba(212,175,55,.16); }
+#india-press .press-image-slot img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: contain; }
+#india-press .press-image-slot.has-image { background: #f2f1ed; }
+#india-press .press-placeholder { position: absolute; inset: 0; z-index: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 18px; padding: 24px; color: #a58d59; background: radial-gradient(ellipse at center,rgba(212,175,55,.06),transparent 70%),#101115; text-align: center; }
+#india-press .press-placeholder svg { width: 46px; height: 56px; }
+#india-press .press-placeholder span { max-width: 26ch; color: #b3a68c; font-size: 12px; line-height: 1.7; }
+#india-press .has-image .press-placeholder { display: none; }
+#india-press [hidden] { display: none !important; }
+#india-press .press-scan-caption { padding: 20px 22px; }
+#india-press .press-scan-caption h4 { margin: 0 0 8px; color: #eee3d1; font: 600 27px/1.15 'Cormorant Garamond',Georgia,serif; }
+#india-press .press-scan-caption p { color: #a99d87; font-size: 11px; line-height: 1.7; }
+#india-press .press-open-scan { display: inline-flex; margin-top: 12px; color: #ddbd78; font-size: 12px; line-height: 1.8; }
+#india-press .press-online-heading { margin-top: 30px; }
+#india-press .press-article-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 20px; }
+#india-press .press-story { display: flex; flex-direction: column; }
+#india-press .press-story-preview { display: block; border-bottom: 1px solid rgba(212,175,55,.16); }
+#india-press .press-image-slot--article { aspect-ratio: 16 / 10; }
+#india-press .press-image-slot--article img { object-fit: cover; }
+#india-press .press-story-body { display: flex; flex: 1; flex-direction: column; align-items: flex-start; gap: 12px; padding: 22px 20px; }
+#india-press .press-story-source { color: #ccb27a; font-size: 11px; font-weight: 500; line-height: 1.65; }
+#india-press .press-story-source time { display: block; margin-top: 4px; color: #988e7e; font-size: 10px; font-weight: 400; }
+#india-press .press-story-title { margin: 0; color: #efe5d5; font: 600 28px/1.14 'Cormorant Garamond',Georgia,serif; }
+#india-press .press-story-description { margin: 0; color: #b8ae9e; font-size: 12px; line-height: 1.8; }
+#india-press .press-story-link { display: inline-flex; align-items: center; gap: 10px; margin-top: auto; padding-top: 5px; color: #e2c684; font-size: 12px; line-height: 1.7; }
+#india-press .press-story-link svg { width: 14px; height: 14px; flex: 0 0 14px; }
+#india-press a:focus-visible { outline: 2px solid #e8cc8c; outline-offset: 4px; }
+#thanks .premium-section-title { font-size: clamp(29px,4.6vw,58px); line-height: 1.06; letter-spacing: .025em; overflow-wrap: anywhere; }
+#thanks .thanks-panel { display: grid; grid-template-columns: minmax(0,.75fr) minmax(0,1.25fr); gap: 42px; align-items: center; padding: clamp(22px,3vw,36px); border: 1px solid rgba(212,175,55,.32); border-radius: 26px; background: radial-gradient(ellipse at 100% 0,rgba(212,175,55,.075),transparent 60%),linear-gradient(145deg,#121114,#08090c); box-shadow: 0 24px 60px rgba(0,0,0,.28); }
+#thanks .thanks-preview { display: block; width: 100%; max-width: 335px; margin: 0 auto; overflow: hidden; border: 1px solid rgba(212,175,55,.32); border-radius: 10px; background: #fff; box-shadow: 0 16px 36px rgba(0,0,0,.32); }
+#thanks .thanks-preview img { display: block; width: 100%; height: auto; }
+#thanks .thanks-original { margin: 0 0 14px; color: #b09d78; font-size: 10px; line-height: 1.8; letter-spacing: .08em; text-transform: uppercase; }
+#thanks .thanks-museum { margin: 0 0 20px; color: #f0e5d3; font: 600 clamp(29px,3.6vw,39px)/1.16 'Cormorant Garamond',Georgia,serif; }
+#thanks .thanks-body { margin: 0; color: #c4bbaa; font-size: 14px; line-height: 1.9; }
+#thanks .thanks-body + .thanks-body { margin-top: 15px; }
+#thanks .thanks-signer { margin-top: 22px; padding-top: 16px; border-top: 1px solid rgba(212,175,55,.20); color: #a99b83; font-size: 11px; line-height: 1.75; }
+#thanks .thanks-link { display: inline-flex; align-items: center; justify-content: center; gap: 12px; margin-top: 22px; padding: 12px 19px; border: 1px solid rgba(212,175,55,.48); border-radius: 999px; background: rgba(212,175,55,.07); color: #e8cd8c; font-size: 12px; font-weight: 500; line-height: 1.7; }
+#thanks .thanks-link svg { width: 15px; height: 15px; flex: 0 0 15px; }
+#thanks .thanks-link:hover { background: rgba(212,175,55,.15); }
+#thanks a:focus-visible { outline: 2px solid #e8cc8c; outline-offset: 5px; }
+@media (max-width: 900px) {
+  #india-press .press-article-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  #india-press .press-article-grid .press-story:last-child { grid-column: 1 / -1; max-width: 480px; width: 100%; justify-self: center; }
+  #thanks .thanks-panel { gap: 26px; }
+}
+@media (max-width: 700px) {
+  #india-press .press-scan-grid, #india-press .press-article-grid { grid-template-columns: minmax(0,1fr); gap: 18px; }
+  #india-press .press-article-grid .press-story:last-child { max-width: none; }
+  #india-press .press-image-slot--scan { height: 320px; }
+  #india-press .press-scan-caption { padding: 18px 20px; }
+  #india-press .press-story-body { padding: 21px 20px; }
+  #thanks .thanks-panel { grid-template-columns: minmax(0,1fr); border-radius: 22px; gap: 28px; }
+  #thanks .thanks-preview { max-width: 300px; }
+  #thanks .thanks-body { font-size: 13px; }
+}
+@media (max-width: 400px) {
+  #india-press .press-scan-caption h4 { font-size: 25px; }
+  #india-press .press-story-title { font-size: 27px; }
+  #thanks .thanks-panel { padding: 22px 18px; }
+  #thanks .thanks-link { width: 100%; padding-left: 12px; padding-right: 12px; }
+}
 
 </style>
 </head>
@@ -1638,73 +1713,73 @@
 <span class="laureate-number" aria-hidden="true">01</span>
 <div class="laureate-content"><p class="laureate-award">Лучший полнометражный игровой фильм</p>
 <h4 class="laureate-film">Дитя народа</h4><p class="laureate-original">People’s Child</p>
-<p class="laureate-meta">Иран</p><details class="film-about"><summary>О фильме</summary><p>Подросток-сирота вынужден покинуть детский дом. Из своего личного дела он узнаёт, что семья потеряла его, и с надеждой отправляется на поиски родных. Он ещё не знает, что это путешествие станет для него путём взросления.</p></details></div>
+<p class="laureate-meta">Иран</p><p class="laureate-credits"><span class="laureate-fact-label">Режиссёр:</span> Mahmoud Karimi</p><p class="laureate-runtime"><span class="laureate-fact-label">Хронометраж:</span> 1 ч 57 мин</p><details class="film-about"><summary>О фильме</summary><p>Подросток-сирота вынужден покинуть детский дом. Из своего личного дела он узнаёт, что семья потеряла его, и с надеждой отправляется на поиски родных. Он ещё не знает, что это путешествие станет для него путём взросления.</p></details></div>
 </li>
 <li class="results-laureate">
 <span class="laureate-number" aria-hidden="true">02</span>
 <div class="laureate-content"><p class="laureate-award">Лучший короткометражный игровой фильм</p>
 <h4 class="laureate-film">Хаппан — мастер саанга</h4><p class="laureate-original">Happan Saangwala</p>
-<p class="laureate-meta">Индия</p><details class="film-about"><summary>О фильме</summary><p>Фильм посвящён исчезающему народному искусству «сваанг» и судьбе мастера Хаппана Саанги. Его внук Битту помогает деду вернуться к творчеству и соединить традиционное представление с современными технологиями.</p></details></div>
+<p class="laureate-meta">Индия</p><p class="laureate-credits"><span class="laureate-fact-label">Режиссёр:</span> Suil Prem Vyas</p><p class="laureate-runtime"><span class="laureate-fact-label">Хронометраж:</span> 32 мин</p><details class="film-about"><summary>О фильме</summary><p>Фильм посвящён исчезающему народному искусству «сваанг» и судьбе мастера Хаппана Саанги. Его внук Битту помогает деду вернуться к творчеству и соединить традиционное представление с современными технологиями.</p></details></div>
 </li>
 <li class="results-laureate">
 <span class="laureate-number" aria-hidden="true">03</span>
 <div class="laureate-content"><p class="laureate-award">Лучший полнометражный документальный фильм</p>
 <h4 class="laureate-film">Петербург Поднебесный</h4><p class="laureate-original">Celestial Petersburg</p>
-<p class="laureate-meta">Россия</p><details class="film-about"><summary>О фильме</summary><p>Документальный фильм о культурных связях России и Китая на примере Санкт-Петербурга. Несмотря на расстояния и различия в истории, герои находят много общего во взглядах и отношении к жизни.</p><p>Кинопутешествие по Петербургу показывает, как город на Неве впитал лучшее мировой культуры, искусства, архитектуры и науки. В привычном европейском облике города открываются и черты китайской культуры.</p><p>Китайцы, живущие, работающие и учащиеся в Петербурге, и петербуржцы, увлечённые Китаем, помогают по-новому увидеть город. Их истории раскрывают прочные связи двух народов, общее настоящее и взгляд в будущее.</p></details></div>
+<p class="laureate-meta">Россия</p><p class="laureate-credits"><span class="laureate-fact-label">Режиссёр:</span> Андрей Егоров</p><p class="laureate-runtime"><span class="laureate-fact-label">Хронометраж:</span> 52 мин</p><details class="film-about"><summary>О фильме</summary><p>Документальный фильм о культурных связях России и Китая на примере Санкт-Петербурга. Несмотря на расстояния и различия в истории, герои находят много общего во взглядах и отношении к жизни.</p><p>Кинопутешествие по Петербургу показывает, как город на Неве впитал лучшее мировой культуры, искусства, архитектуры и науки. В привычном европейском облике города открываются и черты китайской культуры.</p><p>Китайцы, живущие, работающие и учащиеся в Петербурге, и петербуржцы, увлечённые Китаем, помогают по-новому увидеть город. Их истории раскрывают прочные связи двух народов, общее настоящее и взгляд в будущее.</p></details></div>
 </li>
 <li class="results-laureate">
 <span class="laureate-number" aria-hidden="true">04</span>
 <div class="laureate-content"><p class="laureate-award">Лучший короткометражный документальный фильм</p>
 <h4 class="laureate-film">Три сестры</h4>
-<p class="laureate-meta">Россия</p><details class="film-about"><summary>О фильме</summary><p>Искренняя история о семейных связях, силе человеческого духа, традициях и гармонии человека с природой.</p></details></div>
+<p class="laureate-meta">Россия</p><p class="laureate-credits"><span class="laureate-fact-label">Режиссёр:</span> Лолита Исмаилова</p><p class="laureate-runtime"><span class="laureate-fact-label">Хронометраж:</span> 26 мин</p><details class="film-about"><summary>О фильме</summary><p>Искренняя история о семейных связях, силе человеческого духа, традициях и гармонии человека с природой.</p></details></div>
 </li>
 <li class="results-laureate">
 <span class="laureate-number" aria-hidden="true">05</span>
 <div class="laureate-content"><p class="laureate-kind">Специальный приз фестиваля</p><p class="laureate-award">За оригинальность художественного замысла короткометражного игрового фильма</p>
 <h4 class="laureate-film">Ыби</h4><p class="laureate-original">Ybi</p>
-<p class="laureate-meta">Бразилия</p><details class="film-about"><summary>О фильме</summary><p>Фильм обращается к культуре коренных народов Амазонии и экологической теме, раскрывая их в художественной форме.</p></details></div>
+<p class="laureate-meta">Бразилия</p><p class="laureate-credits"><span class="laureate-fact-label">Режиссёры:</span> Eliza Telles, Begê Muniz</p><p class="laureate-runtime"><span class="laureate-fact-label">Хронометраж:</span> 15 мин</p><details class="film-about"><summary>О фильме</summary><p>Фильм обращается к культуре коренных народов Амазонии и экологической теме, раскрывая их в художественной форме.</p></details></div>
 </li>
 <li class="results-laureate">
 <span class="laureate-number" aria-hidden="true">06</span>
 <div class="laureate-content"><p class="laureate-kind">Специальный приз фестиваля</p><p class="laureate-award">За яркое осмысление исторических событий</p>
 <h4 class="laureate-film">Воин от Бога</h4><p class="laureate-original">«Бог войны» / Khodaye Jang</p>
-<p class="laureate-meta">Иран</p><details class="film-about"><summary>О фильме</summary><p>Основанная на реальных событиях картина рассказывает о становлении ракетной программы Ирана и нелёгком пути её «отца», Хасана Техрани-Могаддама. Герой фильма Ибрахим Шарики собирает команду специалистов, которым предстоит в короткий срок остановить обстрелы мирных городов и гибель людей, воспользовавшись помощью ливийцев.</p><p>В 2025 году «Воин от Бога» дебютировал на международном кинофестивале «Фаджр» (Fajr), получив национальную премию «Хрустальный Симорг» (Crystal Simorgh).</p></details></div>
+<p class="laureate-meta">Иран</p><p class="laureate-credits"><span class="laureate-fact-label">Режиссёр:</span> Hossein Darabi</p><p class="laureate-runtime"><span class="laureate-fact-label">Хронометраж:</span> 1 ч 53 мин</p><details class="film-about"><summary>О фильме</summary><p>Основанная на реальных событиях картина рассказывает о становлении ракетной программы Ирана и нелёгком пути её «отца», Хасана Техрани-Могаддама. Герой фильма Ибрахим Шарики собирает команду специалистов, которым предстоит в короткий срок остановить обстрелы мирных городов и гибель людей, воспользовавшись помощью ливийцев.</p><p>В 2025 году «Воин от Бога» дебютировал на международном кинофестивале «Фаджр» (Fajr), получив национальную премию «Хрустальный Симорг» (Crystal Simorgh).</p></details></div>
 </li>
 <li class="results-laureate">
 <span class="laureate-number" aria-hidden="true">07</span>
 <div class="laureate-content"><p class="laureate-kind">Специальный приз фестиваля</p><p class="laureate-award">Лучшая социальная драма</p>
 <h4 class="laureate-film">Тихий человек</h4><p class="laureate-original">Calm Man</p>
-<p class="laureate-meta">Иран</p><details class="film-about"><summary>О фильме</summary><p>Молодую афганскую мигрантку Нобахар вынуждают выйти замуж за пожилого Замана, но в итоге она решается самостоятельно распорядиться своей судьбой.</p></details></div>
+<p class="laureate-meta">Иран</p><p class="laureate-credits"><span class="laureate-fact-label">Режиссёр:</span> Behnoush Sadeghi</p><p class="laureate-runtime"><span class="laureate-fact-label">Хронометраж:</span> 1 ч 39 мин</p><details class="film-about"><summary>О фильме</summary><p>Молодую афганскую мигрантку Нобахар вынуждают выйти замуж за пожилого Замана, но в итоге она решается самостоятельно распорядиться своей судьбой.</p></details></div>
 </li>
 <li class="results-laureate">
 <span class="laureate-number" aria-hidden="true">08</span>
 <div class="laureate-content"><p class="laureate-kind">Специальный приз фестиваля</p><p class="laureate-award">За внимательное отношение к памяти поколений</p>
 <h4 class="laureate-film">Ноль встречает Героя</h4><p class="laureate-original">Zero Meets Hero</p>
-<p class="laureate-meta">Вьетнам</p><details class="film-about"><summary>О фильме</summary><p>Дорожная история о ветеране и его внуке из поколения Z, которые разыскивают бывших товарищей. Фильм о памяти и связи поколений.</p></details></div>
+<p class="laureate-meta">Вьетнам</p><p class="laureate-credits"><span class="laureate-fact-label">Режиссёр:</span> Huỳnh Lập</p><p class="laureate-runtime"><span class="laureate-fact-label">Хронометраж:</span> 1 ч 57 мин</p><details class="film-about"><summary>О фильме</summary><p>Дорожная история о ветеране и его внуке из поколения Z, которые разыскивают бывших товарищей. Фильм о памяти и связи поколений.</p></details></div>
 </li>
 <li class="results-laureate">
 <span class="laureate-number" aria-hidden="true">09</span>
 <div class="laureate-content"><p class="laureate-kind">Специальный приз фестиваля</p><p class="laureate-award">За освещение роли науки в истории России</p>
 <h4 class="laureate-film">Искра</h4><p class="laureate-original">Iskra</p>
-<p class="laureate-meta">Россия</p><p class="laureate-credits">Режиссёр: Евгений Карелинов</p><details class="film-about"><summary>О фильме</summary><p>Фильм о жизненном пути выдающегося русского изобретателя и инженера Павла Яблочкова, совершившего революцию в электротехнике.</p></details></div>
+<p class="laureate-meta">Россия</p><p class="laureate-credits"><span class="laureate-fact-label">Режиссёр:</span> Евгений Карелинов</p><p class="laureate-runtime"><span class="laureate-fact-label">Хронометраж:</span> 27 мин</p><details class="film-about"><summary>О фильме</summary><p>Фильм о жизненном пути выдающегося русского изобретателя и инженера Павла Яблочкова, совершившего революцию в электротехнике.</p></details></div>
 </li>
 <li class="results-laureate">
 <span class="laureate-number" aria-hidden="true">10</span>
 <div class="laureate-content"><p class="laureate-kind">Специальный приз фестиваля</p><p class="laureate-award">За вклад в патриотическое воспитание подрастающего поколения</p>
 <h4 class="laureate-film">Семь вёрст до рассвета</h4><p class="laureate-original">Seven Verst to Dawn</p>
-<p class="laureate-meta">Россия</p><p class="laureate-credits">Режиссёр: Александр Андреев</p><details class="film-about"><summary>О фильме</summary><p>Зима 1942 года, деревня Куракино. В суровых условиях оккупированной Псковской области Матвей Кузьмин повторяет подвиг Ивана Сусанина и предотвращает диверсию в советском тылу.</p><p>Получив приказ провести вражеский отряд в тыл прорвавшихся красноармейцев, Кузьмин подчиняется. Всю ночь старик водит немцев сквозь метель по бездорожью, но враги не подозревают, что он задумал.</p></details></div>
+<p class="laureate-meta">Россия</p><p class="laureate-credits"><span class="laureate-fact-label">Режиссёр:</span> Александр Андреев</p><p class="laureate-runtime"><span class="laureate-fact-label">Хронометраж:</span> 1 ч 42 мин</p><details class="film-about"><summary>О фильме</summary><p>Зима 1942 года, деревня Куракино. В суровых условиях оккупированной Псковской области Матвей Кузьмин повторяет подвиг Ивана Сусанина и предотвращает диверсию в советском тылу.</p><p>Получив приказ провести вражеский отряд в тыл прорвавшихся красноармейцев, Кузьмин подчиняется. Всю ночь старик водит немцев сквозь метель по бездорожью, но враги не подозревают, что он задумал.</p></details></div>
 </li>
 <li class="results-laureate">
 <span class="laureate-number" aria-hidden="true">11</span>
 <div class="laureate-content"><p class="laureate-kind">Специальный приз фестиваля</p><p class="laureate-award">За яркий дебют на фестивальном экране</p>
 <h4 class="laureate-film">Сохрани мою тень</h4><p class="laureate-original">Keep My Shadow</p>
-<p class="laureate-meta">Россия</p><p class="laureate-credits">Режиссёр: Игорь Журавлев</p><details class="film-about"><summary>О фильме</summary><p>Документальный фильм-путешествие по Петербургу Иосифа Бродского. Архивный Ленинград встречается с сегодняшним городом, а стихи и голос поэта оживляют пространство памяти.</p><p>Сквозь улицы, дворы и окна проступают следы человека, которого здесь давно нет. Камера ищет его незримое присутствие в городе, ставшем частью судьбы. Это размышление о времени, разлуке и том, что невозможно стереть из памяти.</p></details></div>
+<p class="laureate-meta">Россия</p><p class="laureate-credits"><span class="laureate-fact-label">Режиссёр:</span> Игорь Журавлев</p><p class="laureate-runtime"><span class="laureate-fact-label">Хронометраж:</span> 12 мин</p><details class="film-about"><summary>О фильме</summary><p>Документальный фильм-путешествие по Петербургу Иосифа Бродского. Архивный Ленинград встречается с сегодняшним городом, а стихи и голос поэта оживляют пространство памяти.</p><p>Сквозь улицы, дворы и окна проступают следы человека, которого здесь давно нет. Камера ищет его незримое присутствие в городе, ставшем частью судьбы. Это размышление о времени, разлуке и том, что невозможно стереть из памяти.</p></details></div>
 </li>
 <li class="results-laureate">
 <span class="laureate-number" aria-hidden="true">12</span>
 <div class="laureate-content"><p class="laureate-kind">Специальный приз фестиваля</p><p class="laureate-award">За создание яркого национального типажа и смелый поиск глубинных объединительных начал в культурах разных народов</p>
 <h4 class="laureate-film">Снежный цветок</h4><p class="laureate-original">Snow Flower</p>
-<p class="laureate-meta">Россия / Индия · совместное производство</p><div class="laureate-people"><p>Награждены актёры фильма:</p><p><strong>Чхая Кадам (Chhaya Kadam)</strong> — Нанда (Nanda)</p><p><strong>Ваибхав Мангале (Vaibhav Mangale)</strong> — Дигья (Digya)</p></div><details class="film-about"><summary>О фильме</summary><p>Индийско-российская драма на языке маратхи, снятая режиссёром Гаджендрой Ахире в тесном сотрудничестве с российскими кинематографистами. История строится на эмоциональном и культурном контрасте между тропическим индийским регионом Конкан и заснеженной Сибирью.</p></details></div>
+<p class="laureate-meta">Россия / Индия · совместное производство</p><p class="laureate-credits"><span class="laureate-fact-label">Режиссёр:</span> Гажендра Ахире</p><p class="laureate-runtime"><span class="laureate-fact-label">Хронометраж:</span> 1 ч 52 мин</p><div class="laureate-people"><p>Награждены актёры фильма:</p><p><strong>Чхая Кадам (Chhaya Kadam)</strong> — Нанда (Nanda)</p><p><strong>Ваибхав Мангале (Vaibhav Mangale)</strong> — Дигья (Digya)</p></div><details class="film-about"><summary>О фильме</summary><p>Индийско-российская драма на языке маратхи, снятая режиссёром Гаджендрой Ахире в тесном сотрудничестве с российскими кинематографистами. История строится на эмоциональном и культурном контрасте между тропическим индийским регионом Конкан и заснеженной Сибирью.</p></details></div>
 </li>
 </ol>
 <div class="results-video-panel" aria-labelledby="results-video-title">
@@ -1714,8 +1789,23 @@
 <a class="results-media-preview" href="https://vkvideo.ru/video-230907003_456239365" target="_blank" rel="noopener noreferrer"><img src="results_media.jpg" alt="Публикация «РОСМЕДИА новости» об итогах фестиваля: интервью Алексея Кравченко" width="1290" height="1670" loading="lazy" decoding="async"></a>
 <div><p class="results-kicker">Фестиваль в СМИ</p><h3 class="results-panel-title" id="results-media-title">Итоги БРИКС+ в репортаже «РОСМЕДИА»</h3><p class="results-media-source">РОСМЕДИА новости · ВК Видео</p><p class="results-body">Победители первого сезона, встреча в пресс-центре ТАСС и разговор о том, как кино объединяет культуры и кинематографистов разных стран, — в видеорепортаже «РОСМЕДИА новости».</p><a class="results-text-link" href="https://vkvideo.ru/video-230907003_456239365" target="_blank" rel="noopener noreferrer">Смотреть репортаж в ВК Видео<svg viewbox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></a></div>
 </div>
+<div id="india-press" aria-labelledby="india-press-title">
+<div class="press-extension-header"><p class="results-kicker">Международный отклик</p><h3 class="press-extension-title" id="india-press-title">Индийская пресса</h3><p class="results-body">Газетные публикации и материалы индийских изданий о фестивале и его лауреатах.</p></div>
+<h4 class="press-group-title">Печатная пресса</h4><div class="press-scan-grid"><!-- Newspaper scan 01: upload india_newspaper_01.jpg next to the HTML files. -->
+<article class="press-scan-card"><div class="press-image-slot press-image-slot--scan"><img src="india_newspaper_01.jpg" alt="Газетная публикация 01" loading="lazy" decoding="async"/><div class="press-placeholder"><svg viewBox="0 0 48 56" fill="none" aria-hidden="true"><path d="M10 3h20l9 9v41H10V3Z" stroke="currentColor" stroke-width="1.3"/><path d="M30 3v10h9M17 22h15M17 29h15M17 36h15M17 43h10" stroke="currentColor" stroke-width="1.3"/></svg><span>Скан газетной публикации</span></div></div><div class="press-scan-caption"><h4>Газетная публикация 01</h4><p>Индия · На хинди</p><a class="press-open-scan" href="india_newspaper_01.jpg" target="_blank" rel="noopener noreferrer" hidden>Открыть скан</a></div></article><!-- Newspaper scan 02: upload india_newspaper_02.jpg next to the HTML files. -->
+<article class="press-scan-card"><div class="press-image-slot press-image-slot--scan"><img src="india_newspaper_02.jpg" alt="Газетная публикация 02" loading="lazy" decoding="async"/><div class="press-placeholder"><svg viewBox="0 0 48 56" fill="none" aria-hidden="true"><path d="M10 3h20l9 9v41H10V3Z" stroke="currentColor" stroke-width="1.3"/><path d="M30 3v10h9M17 22h15M17 29h15M17 36h15M17 43h10" stroke="currentColor" stroke-width="1.3"/></svg><span>Скан газетной публикации</span></div></div><div class="press-scan-caption"><h4>Газетная публикация 02</h4><p>Индия · На хинди</p><a class="press-open-scan" href="india_newspaper_02.jpg" target="_blank" rel="noopener noreferrer" hidden>Открыть скан</a></div></article></div>
+<h4 class="press-group-title press-online-heading">Публикации онлайн</h4><div class="press-article-grid"><article class="press-story"><a class="press-story-preview" href="https://www.navarashtra.com/entertainment/marathi-cinema/brics-film-festival-snow-flower-happan-sangwala-indian-films-awards-rk-1384304.html" target="_blank" rel="noopener noreferrer" aria-label="Индийское кино среди лауреатов БРИКС+"><div class="press-image-slot press-image-slot--article"><img src="india_article_01.jpg" alt="Иллюстрация к публикации: Navarashtra" loading="lazy" decoding="async"/><div class="press-placeholder"><svg viewBox="0 0 48 56" fill="none" aria-hidden="true"><path d="M10 3h20l9 9v41H10V3Z" stroke="currentColor" stroke-width="1.3"/><path d="M30 3v10h9M17 22h15M17 29h15M17 36h15M17 43h10" stroke="currentColor" stroke-width="1.3"/></svg><span>Navarashtra</span></div></div></a><div class="press-story-body"><p class="press-story-source">Navarashtra<time datetime="2026-11-18">18 ноября 2026</time></p><h4 class="press-story-title">Индийское кино среди лауреатов БРИКС+</h4><p class="press-story-description">О наградах «Хаппан — мастер саанга» и актёров «Снежного цветка», а также международном жюри фестиваля.</p><a class="press-story-link" href="https://www.navarashtra.com/entertainment/marathi-cinema/brics-film-festival-snow-flower-happan-sangwala-indian-films-awards-rk-1384304.html" target="_blank" rel="noopener noreferrer">Читать публикацию<svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></article><article class="press-story"><a class="press-story-preview" href="https://indoresamachar.net/?p=265122" target="_blank" rel="noopener noreferrer" aria-label="Кино без границ: индийские лауреаты БРИКС+"><div class="press-image-slot press-image-slot--article"><img src="india_article_02.jpg" alt="Иллюстрация к публикации: Indore Samachar" loading="lazy" decoding="async"/><div class="press-placeholder"><svg viewBox="0 0 48 56" fill="none" aria-hidden="true"><path d="M10 3h20l9 9v41H10V3Z" stroke="currentColor" stroke-width="1.3"/><path d="M30 3v10h9M17 22h15M17 29h15M17 36h15M17 43h10" stroke="currentColor" stroke-width="1.3"/></svg><span>Indore Samachar</span></div></div></a><div class="press-story-body"><p class="press-story-source">Indore Samachar<time datetime="2026-11-18">18 ноября 2026</time></p><h4 class="press-story-title">Кино без границ: индийские лауреаты БРИКС+</h4><p class="press-story-description">Материал о фестивале в Москве и Санкт-Петербурге, традиционном искусстве сваанг и признании индийских кинематографистов.</p><a class="press-story-link" href="https://indoresamachar.net/?p=265122" target="_blank" rel="noopener noreferrer">Читать публикацию<svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></article><article class="press-story"><a class="press-story-preview" href="https://www.amritvichar.com/special-note/glamworld/entertainment/brics-film-festival-indian-cinema-from-konkan-to-siberia-happan/article-599420" target="_blank" rel="noopener noreferrer" aria-label="От Конкана до Сибири"><div class="press-image-slot press-image-slot--article"><img src="india_article_03.webp" alt="Иллюстрация к публикации: Amrit Vichar" loading="lazy" decoding="async"/><div class="press-placeholder"><svg viewBox="0 0 48 56" fill="none" aria-hidden="true"><path d="M10 3h20l9 9v41H10V3Z" stroke="currentColor" stroke-width="1.3"/><path d="M30 3v10h9M17 22h15M17 29h15M17 36h15M17 43h10" stroke="currentColor" stroke-width="1.3"/></svg><span>Amrit Vichar</span></div></div></a><div class="press-story-body"><p class="press-story-source">Amrit Vichar<time datetime="2026-11-18">18 ноября 2026</time></p><h4 class="press-story-title">От Конкана до Сибири</h4><p class="press-story-description">О российско-индийском сотрудничестве и международном признании «Хаппан — мастер саанга» и команды «Снежного цветка».</p><a class="press-story-link" href="https://www.amritvichar.com/special-note/glamworld/entertainment/brics-film-festival-indian-cinema-from-konkan-to-siberia-happan/article-599420" target="_blank" rel="noopener noreferrer">Читать публикацию<svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></article></div>
+</div>
 </div>
 </section>
+
+<section id="thanks" aria-labelledby="thanks-title">
+<div class="premium-section-header"><div class="premium-section-kicker">Сотрудничество и признание</div><h2 class="premium-section-title" id="thanks-title">Благодарственное письмо</h2></div>
+<div class="thanks-panel"><a class="thanks-preview" href="thanks_letter_2026.pdf" target="_blank" rel="noopener noreferrer" aria-label="Открыть письмо (PDF)"><img src="thanks_letter_2026.jpg" alt="Благодарственное письмо Центрального музея почвоведения имени В. В. Докучаева Виктории Лукиной" width="1242" height="1755" loading="lazy" decoding="async"/></a>
+<div class="thanks-copy"><p class="thanks-original">Официальное письмо · Оригинал на русском языке</p><h3 class="thanks-museum">Центральный музей почвоведения имени В. В. Докучаева</h3><p class="thanks-body">В письме на имя генерального продюсера фестиваля Виктории Лукиной музей отмечает подбор фильмов и организацию фестивального показа 29 октября 2026 года.</p><p class="thanks-body">Картины о науке, природе и открытиях вызвали живой интерес аудитории. Гости и участники высоко оценили программу и выбор научного музея в качестве площадки фестиваля.</p><p class="thanks-signer">Е. Ю. Сухачева · Директор музея</p><a class="thanks-link" href="thanks_letter_2026.pdf" target="_blank" rel="noopener noreferrer">Открыть письмо (PDF)<svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></div>
+</section>
+
+
 <section id="news">
 <div class="premium-section-header">
 <div class="premium-section-kicker">BRICS+ 2026</div>
@@ -1980,5 +2070,25 @@
     });
   }
 </script>
+
+<script>
+(() => {
+  document.querySelectorAll('#india-press .press-image-slot img').forEach(image => {
+    const refresh = () => {
+      const ready = image.complete && image.naturalWidth > 0;
+      image.hidden = !ready;
+      const slot = image.closest('.press-image-slot');
+      slot.classList.toggle('has-image', ready);
+      const card = image.closest('.press-scan-card');
+      const openLink = card && card.querySelector('.press-open-scan');
+      if (openLink) openLink.hidden = !ready;
+    };
+    image.addEventListener('load', refresh);
+    image.addEventListener('error', refresh);
+    if (image.complete) refresh();
+  });
+})();
+</script>
+
 </body>
 </html>
