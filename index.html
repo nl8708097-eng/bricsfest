@@ -350,7 +350,7 @@
       opacity: 0.9; pointer-events: none;
     }
     .news-grid {
-      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+      display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
       gap: 14px; font-size: 13px;
     }
     .news-card {
@@ -1396,7 +1396,7 @@
 @media (max-width: 700px) { #program .nov3-film-grid { grid-template-columns: minmax(0,1fr); } }
 
 </style>
-<meta name="festival-content-version" content="2026-12-02-press-and-film-facts"/>
+<meta name="festival-content-version" content="2026-12-15-iran-meeting"/>
 <style id="festival-results-styles">
 
 /* Festival results: first edition, November 2026. */
@@ -1584,6 +1584,23 @@
 }
 
 </style>
+<style id="iran-meeting-styles">
+#news .news-gallery-link { align-self: flex-start; margin-top: auto; padding-top: 7px; color: #e2c684; font-size: 12px; line-height: 1.65; }
+#news .news-gallery-link:hover { text-decoration: underline; }
+#news .news-gallery-link:focus-visible, #iran-photos a:focus-visible { outline: 2px solid #e8cc8c; outline-offset: -3px; }
+#results .results-meeting { margin-top: 26px; padding-top: 24px; border-top: 1px solid rgba(212,175,55,.20); scroll-margin-top: calc(var(--header-offset, 100px) + 18px); }
+#results .results-meeting-photos { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px; }
+#results .results-meeting-photos .results-photo-frame { display: block; flex: none; aspect-ratio: 4 / 3; }
+#results .results-meeting-photos figcaption { display: block; }
+#results .results-photo-note { display: block; margin-top: 3px; color: #b3a99a; }
+@media (min-width: 901px) {
+  #news .news-image-wrap, #news .news-image { height: auto; aspect-ratio: 16 / 9; }
+  #news .news-image-wrap img { aspect-ratio: 16 / 9; }
+}
+@media (max-width: 700px) {
+  #results .results-meeting-photos { grid-template-columns: minmax(0,1fr); gap: 16px; }
+}
+</style>
 </head>
 <body>
 <header>
@@ -1707,6 +1724,20 @@
 <figure class="results-photo results-photo--press"><div class="results-photo-frame"><img src="results_press.jpg" alt="Участники пресс-конференции об итогах кинофестиваля БРИКС+ в ТАСС" width="1290" height="753" loading="lazy" decoding="async"></div><figcaption>Пресс-конференция в ТАСС · Москва, 6 ноября 2026</figcaption></figure>
 <figure class="results-photo results-photo--interview"><div class="results-photo-frame"><img src="results_interview.jpg" alt="Интервью Ивана Болотникова в пресс-центре ТАСС" width="1102" height="1697" loading="lazy" decoding="async"></div><figcaption>Иван Болотников · Интервью в пресс-центре ТАСС</figcaption></figure>
 </div>
+<section class="results-meeting" id="iran-photos" aria-labelledby="iran-photos-title">
+<p class="results-kicker">Фотогалерея</p>
+<h3 class="results-panel-title" id="iran-photos-title">Встреча в Министерстве культуры Ирана</h3>
+<div class="results-meeting-photos">
+<figure class="results-photo">
+<a class="results-photo-frame" href="iran_meeting_01.jpg" target="_blank" rel="noopener" aria-label="Раэд Фаридзаде с призом кинофестиваля — открыть фото в полном размере"><img src="iran_meeting_01.jpg" alt="Раэд Фаридзаде держит прозрачный приз кинофестиваля БРИКС+" width="1280" height="960" loading="lazy" decoding="async"></a>
+<figcaption>Раэд Фаридзаде с призом кинофестиваля</figcaption>
+</figure>
+<figure class="results-photo">
+<a class="results-photo-frame" href="iran_meeting_02.jpg" target="_blank" rel="noopener" aria-label="Приз и диплом для фильма «Дитя народа» — открыть фото в полном размере"><img src="iran_meeting_02.jpg" alt="Раэд Фаридзаде с призом и дипломом фильма «Дитя народа» в золотой рамке" width="1448" height="1086" loading="lazy" decoding="async"></a>
+<figcaption>Приз и диплом для фильма «Дитя народа»<small class="results-photo-note">Рамка добавлена при обработке фото.</small></figcaption>
+</figure>
+</div>
+</section>
 <div class="results-award-heading" id="laureates">
 <div><p class="results-kicker">Решение международного жюри</p><h3 class="results-heading">Лауреаты фестиваля</h3><p class="results-body">12 наград — за искусство рассказывать истории, национальный характер и диалог культур. Поздравляем авторов, актёров и команды фильмов!</p></div>
 <figure class="results-trophy"><img src="results_trophy.png" alt="Прозрачный приз кинофестиваля БРИКС+ с гравировкой пламени" width="1143" height="1376" loading="lazy" decoding="async"><figcaption>Приз Международного кинофестиваля БРИКС+</figcaption></figure>
@@ -1806,8 +1837,8 @@
 <div id="india-press" aria-labelledby="india-press-title">
 <div class="press-extension-header"><p class="results-kicker">Международный отклик</p><h3 class="press-extension-title" id="india-press-title">Индийская пресса</h3><p class="results-body">Газетные публикации и материалы индийских изданий о фестивале и его лауреатах.</p></div>
 <h4 class="press-group-title">Печатная пресса</h4><div class="press-scan-grid"><!-- Newspaper scan 01: upload india_newspaper_01.jpg next to the HTML files. -->
-<article class="press-scan-card"><div class="press-image-slot press-image-slot--scan"><img src="india_newspaper_01.jpg" alt="Газетная публикация 01" loading="lazy" decoding="async"/><div class="press-placeholder"><svg viewBox="0 0 48 56" fill="none" aria-hidden="true"><path d="M10 3h20l9 9v41H10V3Z" stroke="currentColor" stroke-width="1.3"/><path d="M30 3v10h9M17 22h15M17 29h15M17 36h15M17 43h10" stroke="currentColor" stroke-width="1.3"/></svg><span>Скан газетной публикации</span></div></div><div class="press-scan-caption"><h4>Газетная публикация 01</h4><p>Индия · На хинди</p><a class="press-open-scan" href="india_newspaper_01.jpg" target="_blank" rel="noopener noreferrer" hidden>Открыть скан</a></div></article><!-- Newspaper scan 02: upload india_newspaper_02.jpg next to the HTML files. -->
-<article class="press-scan-card"><div class="press-image-slot press-image-slot--scan"><img src="india_newspaper_02.jpg" alt="Газетная публикация 02" loading="lazy" decoding="async"/><div class="press-placeholder"><svg viewBox="0 0 48 56" fill="none" aria-hidden="true"><path d="M10 3h20l9 9v41H10V3Z" stroke="currentColor" stroke-width="1.3"/><path d="M30 3v10h9M17 22h15M17 29h15M17 36h15M17 43h10" stroke="currentColor" stroke-width="1.3"/></svg><span>Скан газетной публикации</span></div></div><div class="press-scan-caption"><h4>Газетная публикация 02</h4><p>Индия · На хинди</p><a class="press-open-scan" href="india_newspaper_02.jpg" target="_blank" rel="noopener noreferrer" hidden>Открыть скан</a></div></article></div>
+<article class="press-scan-card"><div class="press-image-slot press-image-slot--scan"><img src="india_newspaper_01.jpg" alt="Публикация о кинофестивале БРИКС+ в газете «Экта Кесари»" loading="lazy" decoding="async"/><div class="press-placeholder"><svg viewBox="0 0 48 56" fill="none" aria-hidden="true"><path d="M10 3h20l9 9v41H10V3Z" stroke="currentColor" stroke-width="1.3"/><path d="M30 3v10h9M17 22h15M17 29h15M17 36h15M17 43h10" stroke="currentColor" stroke-width="1.3"/></svg><span>Скан газетной публикации</span></div></div><div class="press-scan-caption"><h4>«Экта Кесари»</h4><p>Индия · На хинди</p><a class="press-open-scan" href="india_newspaper_01.jpg" target="_blank" rel="noopener noreferrer" hidden>Открыть скан</a></div></article><!-- Newspaper scan 02: upload india_newspaper_02.jpg next to the HTML files. -->
+<article class="press-scan-card"><div class="press-image-slot press-image-slot--scan"><img src="india_newspaper_02.jpg" alt="Публикация о кинофестивале БРИКС+ в газете «Дайник Джагран»" loading="lazy" decoding="async"/><div class="press-placeholder"><svg viewBox="0 0 48 56" fill="none" aria-hidden="true"><path d="M10 3h20l9 9v41H10V3Z" stroke="currentColor" stroke-width="1.3"/><path d="M30 3v10h9M17 22h15M17 29h15M17 36h15M17 43h10" stroke="currentColor" stroke-width="1.3"/></svg><span>Скан газетной публикации</span></div></div><div class="press-scan-caption"><h4>«Дайник Джагран»</h4><p>Индия · На хинди</p><a class="press-open-scan" href="india_newspaper_02.jpg" target="_blank" rel="noopener noreferrer" hidden>Открыть скан</a></div></article></div>
 <h4 class="press-group-title press-online-heading">Публикации онлайн</h4><div class="press-article-grid"><article class="press-story"><a class="press-story-preview" href="https://www.navarashtra.com/entertainment/marathi-cinema/brics-film-festival-snow-flower-happan-sangwala-indian-films-awards-rk-1384304.html" target="_blank" rel="noopener noreferrer" aria-label="Индийское кино среди лауреатов БРИКС+"><div class="press-image-slot press-image-slot--article"><img src="india_article_01.jpg" alt="Иллюстрация к публикации: Navarashtra" loading="lazy" decoding="async"/><div class="press-placeholder"><svg viewBox="0 0 48 56" fill="none" aria-hidden="true"><path d="M10 3h20l9 9v41H10V3Z" stroke="currentColor" stroke-width="1.3"/><path d="M30 3v10h9M17 22h15M17 29h15M17 36h15M17 43h10" stroke="currentColor" stroke-width="1.3"/></svg><span>Navarashtra</span></div></div></a><div class="press-story-body"><p class="press-story-source">Navarashtra<time datetime="2026-11-18">18 ноября 2026</time></p><h4 class="press-story-title">Индийское кино среди лауреатов БРИКС+</h4><p class="press-story-description">О наградах «Хаппан — мастер саанга» и актёров «Снежного цветка», а также международном жюри фестиваля.</p><a class="press-story-link" href="https://www.navarashtra.com/entertainment/marathi-cinema/brics-film-festival-snow-flower-happan-sangwala-indian-films-awards-rk-1384304.html" target="_blank" rel="noopener noreferrer">Читать публикацию<svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></article><article class="press-story"><a class="press-story-preview" href="https://indoresamachar.net/?p=265122" target="_blank" rel="noopener noreferrer" aria-label="Кино без границ: индийские лауреаты БРИКС+"><div class="press-image-slot press-image-slot--article"><img src="india_article_02.jpg" alt="Иллюстрация к публикации: Indore Samachar" loading="lazy" decoding="async"/><div class="press-placeholder"><svg viewBox="0 0 48 56" fill="none" aria-hidden="true"><path d="M10 3h20l9 9v41H10V3Z" stroke="currentColor" stroke-width="1.3"/><path d="M30 3v10h9M17 22h15M17 29h15M17 36h15M17 43h10" stroke="currentColor" stroke-width="1.3"/></svg><span>Indore Samachar</span></div></div></a><div class="press-story-body"><p class="press-story-source">Indore Samachar<time datetime="2026-11-18">18 ноября 2026</time></p><h4 class="press-story-title">Кино без границ: индийские лауреаты БРИКС+</h4><p class="press-story-description">Материал о фестивале в Москве и Санкт-Петербурге, традиционном искусстве сваанг и признании индийских кинематографистов.</p><a class="press-story-link" href="https://indoresamachar.net/?p=265122" target="_blank" rel="noopener noreferrer">Читать публикацию<svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></article><article class="press-story"><a class="press-story-preview" href="https://www.amritvichar.com/special-note/glamworld/entertainment/brics-film-festival-indian-cinema-from-konkan-to-siberia-happan/article-599420" target="_blank" rel="noopener noreferrer" aria-label="От Конкана до Сибири"><div class="press-image-slot press-image-slot--article"><img src="india_article_03.webp" alt="Иллюстрация к публикации: Amrit Vichar" loading="lazy" decoding="async"/><div class="press-placeholder"><svg viewBox="0 0 48 56" fill="none" aria-hidden="true"><path d="M10 3h20l9 9v41H10V3Z" stroke="currentColor" stroke-width="1.3"/><path d="M30 3v10h9M17 22h15M17 29h15M17 36h15M17 43h10" stroke="currentColor" stroke-width="1.3"/></svg><span>Amrit Vichar</span></div></div></a><div class="press-story-body"><p class="press-story-source">Amrit Vichar<time datetime="2026-11-18">18 ноября 2026</time></p><h4 class="press-story-title">От Конкана до Сибири</h4><p class="press-story-description">О российско-индийском сотрудничестве и международном признании «Хаппан — мастер саанга» и команды «Снежного цветка».</p><a class="press-story-link" href="https://www.amritvichar.com/special-note/glamworld/entertainment/brics-film-festival-indian-cinema-from-konkan-to-siberia-happan/article-599420" target="_blank" rel="noopener noreferrer">Читать публикацию<svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></article></div>
 </div>
 </div>
@@ -1827,6 +1858,13 @@
 </div>
 <div class="glass-block">
 <div class="news-grid">
+<article class="news-card">
+<div class="news-image-wrap"><img src="news_iran_award.jpg" alt="Иллюстрация к новости: приз и диплом кинофестиваля БРИКС+" width="1200" height="675" loading="lazy" decoding="async"></div>
+<div class="news-tag">🌍 Международные встречи</div>
+<h3 class="news-title">Встреча в Иране: награды для фильма «Дитя народа»</h3>
+<p class="news-text">В Министерстве культуры и исламской ориентации Ирана команда кинофестиваля БРИКС+ встретилась с заместителем министра Раэдом Фаридзаде, главой Иранской организации кинематографии. Через него авторам фильма «Дитя народа» (People’s Child) передадут диплом и приз за победу в номинации «Лучший полнометражный игровой фильм».</p>
+<a class="news-gallery-link" href="#iran-photos">Фото со встречи <span aria-hidden="true">→</span></a>
+</article>
 <article class="news-card">
 <div class="news-image-wrap"><img alt="Новость об итогах Международного кинофестиваля БРИКС+" src="news_assembly.png"></div>
 <div class="news-tag">🌍 События</div>

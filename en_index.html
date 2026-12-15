@@ -349,7 +349,7 @@
       opacity: 0.9; pointer-events: none;
     }
     .news-grid {
-      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+      display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
       gap: 14px; font-size: 13px;
     }
     .news-card {
@@ -1603,7 +1603,7 @@
 @media (max-width: 700px) { #program .nov3-film-grid { grid-template-columns: minmax(0,1fr); } }
 
 </style>
-<meta name="festival-content-version" content="2026-12-02-press-and-film-facts"/>
+<meta name="festival-content-version" content="2026-12-15-iran-meeting"/>
 <style id="festival-results-styles">
 
 /* Festival results: first edition, November 2026. */
@@ -1791,6 +1791,23 @@
 }
 
 </style>
+<style id="iran-meeting-styles">
+#news .news-gallery-link { align-self: flex-start; margin-top: auto; padding-top: 7px; color: #e2c684; font-size: 12px; line-height: 1.65; }
+#news .news-gallery-link:hover { text-decoration: underline; }
+#news .news-gallery-link:focus-visible, #iran-photos a:focus-visible { outline: 2px solid #e8cc8c; outline-offset: -3px; }
+#results .results-meeting { margin-top: 26px; padding-top: 24px; border-top: 1px solid rgba(212,175,55,.20); scroll-margin-top: calc(var(--header-offset, 100px) + 18px); }
+#results .results-meeting-photos { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px; }
+#results .results-meeting-photos .results-photo-frame { display: block; flex: none; aspect-ratio: 4 / 3; }
+#results .results-meeting-photos figcaption { display: block; }
+#results .results-photo-note { display: block; margin-top: 3px; color: #b3a99a; }
+@media (min-width: 901px) {
+  #news .news-image-wrap, #news .news-image { height: auto; aspect-ratio: 16 / 9; }
+  #news .news-image-wrap img { aspect-ratio: 16 / 9; }
+}
+@media (max-width: 700px) {
+  #results .results-meeting-photos { grid-template-columns: minmax(0,1fr); gap: 16px; }
+}
+</style>
 </head>
 <body>
 <header>
@@ -1919,6 +1936,20 @@
 <figure class="results-photo results-photo--press"><div class="results-photo-frame"><img src="results_press.jpg" alt="Participants in the BRICS+ Film Festival results press conference at TASS" width="1290" height="753" loading="lazy" decoding="async"></div><figcaption>Press conference at TASS · Moscow, 6 November 2026</figcaption></figure>
 <figure class="results-photo results-photo--interview"><div class="results-photo-frame"><img src="results_interview.jpg" alt="Ivan Bolotnikov being interviewed at the TASS press centre" width="1102" height="1697" loading="lazy" decoding="async"></div><figcaption>Ivan Bolotnikov · Interview at the TASS press centre</figcaption></figure>
 </div>
+<section class="results-meeting" id="iran-photos" aria-labelledby="iran-photos-title">
+<p class="results-kicker">Photo Gallery</p>
+<h3 class="results-panel-title" id="iran-photos-title">Meeting at Iran’s Ministry of Culture</h3>
+<div class="results-meeting-photos">
+<figure class="results-photo">
+<a class="results-photo-frame" href="iran_meeting_01.jpg" target="_blank" rel="noopener" aria-label="Raed Faridzadeh with the festival trophy — open the full-size photo"><img src="iran_meeting_01.jpg" alt="Raed Faridzadeh holding the glass BRICS+ Film Festival trophy" width="1280" height="960" loading="lazy" decoding="async"></a>
+<figcaption>Raed Faridzadeh with the festival trophy</figcaption>
+</figure>
+<figure class="results-photo">
+<a class="results-photo-frame" href="iran_meeting_02.jpg" target="_blank" rel="noopener" aria-label="The trophy and diploma for People’s Child — open the full-size photo"><img src="iran_meeting_02.jpg" alt="Raed Faridzadeh with the trophy and the People’s Child diploma in a gold frame" width="1448" height="1086" loading="lazy" decoding="async"></a>
+<figcaption>The trophy and diploma for People’s Child<small class="results-photo-note">The frame was added during photo editing.</small></figcaption>
+</figure>
+</div>
+</section>
 <div class="results-award-heading" id="laureates">
 <div><p class="results-kicker">The International Jury’s Decision</p><h3 class="results-heading">Festival Laureates</h3><p class="results-body">12 awards celebrating the art of storytelling, national character and cultural dialogue. Congratulations to the filmmakers, actors and film teams!</p></div>
 <figure class="results-trophy"><img src="results_trophy.png" alt="Transparent BRICS+ Film Festival award with an engraved flame" width="1143" height="1376" loading="lazy" decoding="async"><figcaption>The BRICS+ International Film Festival Award</figcaption></figure>
@@ -2017,8 +2048,8 @@
 <div id="india-press" aria-labelledby="india-press-title">
 <div class="press-extension-header"><p class="results-kicker">International Coverage</p><h3 class="press-extension-title" id="india-press-title">Indian Press</h3><p class="results-body">Newspaper coverage and reports by Indian publications on the festival and its laureates.</p></div>
 <h4 class="press-group-title">Print Coverage</h4><div class="press-scan-grid"><!-- Newspaper scan 01: upload india_newspaper_01.jpg next to the HTML files. -->
-<article class="press-scan-card"><div class="press-image-slot press-image-slot--scan"><img src="india_newspaper_01.jpg" alt="Newspaper Publication 01" loading="lazy" decoding="async"/><div class="press-placeholder"><svg viewBox="0 0 48 56" fill="none" aria-hidden="true"><path d="M10 3h20l9 9v41H10V3Z" stroke="currentColor" stroke-width="1.3"/><path d="M30 3v10h9M17 22h15M17 29h15M17 36h15M17 43h10" stroke="currentColor" stroke-width="1.3"/></svg><span>Newspaper scan</span></div></div><div class="press-scan-caption"><h4>Newspaper Publication 01</h4><p>India · In Hindi</p><a class="press-open-scan" href="india_newspaper_01.jpg" target="_blank" rel="noopener noreferrer" hidden>Open the Scan</a></div></article><!-- Newspaper scan 02: upload india_newspaper_02.jpg next to the HTML files. -->
-<article class="press-scan-card"><div class="press-image-slot press-image-slot--scan"><img src="india_newspaper_02.jpg" alt="Newspaper Publication 02" loading="lazy" decoding="async"/><div class="press-placeholder"><svg viewBox="0 0 48 56" fill="none" aria-hidden="true"><path d="M10 3h20l9 9v41H10V3Z" stroke="currentColor" stroke-width="1.3"/><path d="M30 3v10h9M17 22h15M17 29h15M17 36h15M17 43h10" stroke="currentColor" stroke-width="1.3"/></svg><span>Newspaper scan</span></div></div><div class="press-scan-caption"><h4>Newspaper Publication 02</h4><p>India · In Hindi</p><a class="press-open-scan" href="india_newspaper_02.jpg" target="_blank" rel="noopener noreferrer" hidden>Open the Scan</a></div></article></div>
+<article class="press-scan-card"><div class="press-image-slot press-image-slot--scan"><img src="india_newspaper_01.jpg" alt="BRICS+ Film Festival coverage in Ekta Kesari" loading="lazy" decoding="async"/><div class="press-placeholder"><svg viewBox="0 0 48 56" fill="none" aria-hidden="true"><path d="M10 3h20l9 9v41H10V3Z" stroke="currentColor" stroke-width="1.3"/><path d="M30 3v10h9M17 22h15M17 29h15M17 36h15M17 43h10" stroke="currentColor" stroke-width="1.3"/></svg><span>Newspaper scan</span></div></div><div class="press-scan-caption"><h4>Ekta Kesari</h4><p>India · In Hindi</p><a class="press-open-scan" href="india_newspaper_01.jpg" target="_blank" rel="noopener noreferrer" hidden>Open the Scan</a></div></article><!-- Newspaper scan 02: upload india_newspaper_02.jpg next to the HTML files. -->
+<article class="press-scan-card"><div class="press-image-slot press-image-slot--scan"><img src="india_newspaper_02.jpg" alt="BRICS+ Film Festival coverage in Dainik Jagran" loading="lazy" decoding="async"/><div class="press-placeholder"><svg viewBox="0 0 48 56" fill="none" aria-hidden="true"><path d="M10 3h20l9 9v41H10V3Z" stroke="currentColor" stroke-width="1.3"/><path d="M30 3v10h9M17 22h15M17 29h15M17 36h15M17 43h10" stroke="currentColor" stroke-width="1.3"/></svg><span>Newspaper scan</span></div></div><div class="press-scan-caption"><h4>Dainik Jagran</h4><p>India · In Hindi</p><a class="press-open-scan" href="india_newspaper_02.jpg" target="_blank" rel="noopener noreferrer" hidden>Open the Scan</a></div></article></div>
 <h4 class="press-group-title press-online-heading">Online Coverage</h4><div class="press-article-grid"><article class="press-story"><a class="press-story-preview" href="https://www.navarashtra.com/entertainment/marathi-cinema/brics-film-festival-snow-flower-happan-sangwala-indian-films-awards-rk-1384304.html" target="_blank" rel="noopener noreferrer" aria-label="Indian Cinema Honoured at BRICS+"><div class="press-image-slot press-image-slot--article"><img src="india_article_01.jpg" alt="Illustration accompanying the article: Navarashtra" loading="lazy" decoding="async"/><div class="press-placeholder"><svg viewBox="0 0 48 56" fill="none" aria-hidden="true"><path d="M10 3h20l9 9v41H10V3Z" stroke="currentColor" stroke-width="1.3"/><path d="M30 3v10h9M17 22h15M17 29h15M17 36h15M17 43h10" stroke="currentColor" stroke-width="1.3"/></svg><span>Navarashtra</span></div></div></a><div class="press-story-body"><p class="press-story-source">Navarashtra<time datetime="2026-11-18">18 November 2026</time></p><h4 class="press-story-title">Indian Cinema Honoured at BRICS+</h4><p class="press-story-description">A report on the awards for Happan Saangwala and the actors in Snow Flower, alongside the festival’s international jury.</p><a class="press-story-link" href="https://www.navarashtra.com/entertainment/marathi-cinema/brics-film-festival-snow-flower-happan-sangwala-indian-films-awards-rk-1384304.html" target="_blank" rel="noopener noreferrer">Read the Article<svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></article><article class="press-story"><a class="press-story-preview" href="https://indoresamachar.net/?p=265122" target="_blank" rel="noopener noreferrer" aria-label="Cinema Beyond Borders at BRICS+"><div class="press-image-slot press-image-slot--article"><img src="india_article_02.jpg" alt="Illustration accompanying the article: Indore Samachar" loading="lazy" decoding="async"/><div class="press-placeholder"><svg viewBox="0 0 48 56" fill="none" aria-hidden="true"><path d="M10 3h20l9 9v41H10V3Z" stroke="currentColor" stroke-width="1.3"/><path d="M30 3v10h9M17 22h15M17 29h15M17 36h15M17 43h10" stroke="currentColor" stroke-width="1.3"/></svg><span>Indore Samachar</span></div></div></a><div class="press-story-body"><p class="press-story-source">Indore Samachar<time datetime="2026-11-18">18 November 2026</time></p><h4 class="press-story-title">Cinema Beyond Borders at BRICS+</h4><p class="press-story-description">Coverage of the festival in Moscow and Saint Petersburg, the traditional art of swaang and recognition for Indian filmmakers.</p><a class="press-story-link" href="https://indoresamachar.net/?p=265122" target="_blank" rel="noopener noreferrer">Read the Article<svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></article><article class="press-story"><a class="press-story-preview" href="https://www.amritvichar.com/special-note/glamworld/entertainment/brics-film-festival-indian-cinema-from-konkan-to-siberia-happan/article-599420" target="_blank" rel="noopener noreferrer" aria-label="From Konkan to Siberia"><div class="press-image-slot press-image-slot--article"><img src="india_article_03.webp" alt="Illustration accompanying the article: Amrit Vichar" loading="lazy" decoding="async"/><div class="press-placeholder"><svg viewBox="0 0 48 56" fill="none" aria-hidden="true"><path d="M10 3h20l9 9v41H10V3Z" stroke="currentColor" stroke-width="1.3"/><path d="M30 3v10h9M17 22h15M17 29h15M17 36h15M17 43h10" stroke="currentColor" stroke-width="1.3"/></svg><span>Amrit Vichar</span></div></div></a><div class="press-story-body"><p class="press-story-source">Amrit Vichar<time datetime="2026-11-18">18 November 2026</time></p><h4 class="press-story-title">From Konkan to Siberia</h4><p class="press-story-description">A story of Indian-Russian collaboration and international recognition for Happan Saangwala and the Snow Flower team.</p><a class="press-story-link" href="https://www.amritvichar.com/special-note/glamworld/entertainment/brics-film-festival-indian-cinema-from-konkan-to-siberia-happan/article-599420" target="_blank" rel="noopener noreferrer">Read the Article<svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></article></div>
 </div>
 </div>
@@ -2039,6 +2070,13 @@
     </div>
 <div class="glass-block">
       <div class="news-grid">
+<article class="news-card">
+<img class="news-image" src="news_iran_award.jpg" alt="Illustration: the BRICS+ Film Festival trophy and a diploma" width="1200" height="675" loading="lazy" decoding="async">
+<div class="news-tag">🌍 International Meetings</div>
+<h3 class="news-title">Meeting in Iran: Awards for People’s Child</h3>
+<p class="news-text">The BRICS+ Film Festival team met with Raed Faridzadeh, Iran’s Deputy Minister of Culture and Islamic Guidance and Head of the Iranian Cinema Organization, at the ministry. The diploma and trophy for Best Fiction Feature will be passed on to the filmmakers of People’s Child through him.</p>
+<a class="news-gallery-link" href="#iran-photos">Photos from the Meeting <span aria-hidden="true">→</span></a>
+</article>
 <article class="news-card"><img class="news-image" src="news_assembly.png" alt="BRICS+ International Film Festival results announcement"><div class="news-tag">🌍 Events</div><div class="news-title">First BRICS+ Film Festival Winners Announced at TASS</div><div class="news-text">On 6 November 2026, the laureates of the first BRICS+ International Film Festival were announced at the TASS press centre in Moscow. Main awards and special prizes honoured films and actors from the participating countries. The full list of winners is available in the Festival Results section.</div></article>
 <article class="news-card"><img class="news-image" src="news_dates.png" alt="Festival dates updated"><div class="news-tag">📅 Important</div><div class="news-title">The Festival Brought Moscow and Saint Petersburg Together</div><div class="news-text">From 29 October to 3 November 2026, the BRICS+ International Film Festival held film screenings in Moscow and Saint Petersburg.</div></article>
 <article class="news-card"><img class="news-image" src="news_submissions_closed.png" alt="Competition submissions are closed"><div class="news-tag">2026 Competition</div><div class="news-title">First Edition Competition: 327 Submissions from 22 Countries</div><div class="news-text">The first edition received 327 film submissions from 22 countries. The selection process has concluded and the international jury has announced the laureates.</div></article>
